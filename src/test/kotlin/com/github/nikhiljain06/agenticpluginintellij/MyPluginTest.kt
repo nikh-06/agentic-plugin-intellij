@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.nikhiljain06.agenticpluginintellij
 
 import com.intellij.ide.highlighter.XmlFileType
 import com.intellij.openapi.components.service
