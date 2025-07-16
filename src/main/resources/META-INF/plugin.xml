@@ -1,0 +1,10 @@
+<idea-plugin>
+    <actions>
+        <action id="RunCommandAction"
+                class="org.jetbrains.plugins.template.RunCommandAction"
+                text="Run Terminal Command"
+                description="Runs a terminal command and shows the result">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>
